@@ -1,0 +1,1 @@
+<Page x:Class="VeloDrive.Pages.ProductsReadOnlyPage" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Товары" FontFamily="Arial"><Grid><TextBlock Text="Каталог товаров" VerticalAlignment="Center" HorizontalAlignment="Center"/></Grid></Page>
